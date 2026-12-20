@@ -1,0 +1,25 @@
+html{
+    max-width: 800px;
+    display: block;
+    margin:0 auto;
+}
+
+img{
+    width: 100%;
+}
+
+.second_image{
+    width: 250px;
+    float: left;
+    padding: 5px;
+}
+
+.third_image{
+    width: 250px;
+    float: right;
+    padding: 5px;
+}
+
+.solo{
+    clear:both;
+}
